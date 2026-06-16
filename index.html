@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eyemagine Limited — AI Brand Studio | Port Moresby, PNG</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#07111f;--navy-mid:#0d1e35;--navy-card:#101d30;--navy-light:#162844;
+  --gold:#c9943a;--gold-light:#e2aa4a;--gold-pale:#f0cc7a;
+  --white:#ffffff;--grey:#7a8fa8;--text:#b8c8da;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--navy);color:var(--white);overflow-x:hidden;}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:16px 56px;background:rgba(7,17,31,0.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(201,148,58,0.12);}
+.nav-brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.nav-eye{width:38px;height:38px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 4px 18px rgba(201,148,58,0.3);}
+.nav-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--white);}
+.nav-name em{color:var(--gold);font-style:italic;}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none;}
+.nav-links a{color:var(--grey);text-decoration:none;font-size:13px;font-weight:500;letter-spacing:0.4px;transition:color 0.2s;}
+.nav-links a:hover{color:var(--gold);}
+.nav-btn{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy);padding:9px 22px;border-radius:3px;font-weight:700;font-size:13px;text-decoration:none;transition:opacity 0.2s;}
+.nav-btn:hover{opacity:0.85;}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:140px 56px 100px;background:radial-gradient(ellipse 90% 70% at 50% 30%,#162844 0%,var(--navy) 65%);}
+.hero-grid{position:absolute;inset:0;opacity:0.05;background-image:linear-gradient(rgba(201,148,58,0.8) 1px,transparent 1px),linear-gradient(90deg,rgba(201,148,58,0.8) 1px,transparent 1px);background-size:64px 64px;}
+.hero-glow{position:absolute;width:700px;height:700px;background:radial-gradient(circle,rgba(201,148,58,0.08) 0%,transparent 65%);top:50%;left:50%;transform:translate(-50%,-50%);}
+.hero-content{text-align:center;max-width:840px;position:relative;z-index:2;}
+.hero-tag{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin-bottom:28px;display:flex;align-items:center;justify-content:center;gap:14px;}
+.hero-tag::before,.hero-tag::after{content:'';width:36px;height:1px;background:var(--gold);opacity:0.4;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(40px,7.5vw,88px);font-weight:900;line-height:1.03;margin-bottom:26px;}
+h1 .t1{display:block;color:var(--white);}
+h1 .t2{display:block;color:var(--gold);font-style:italic;}
+h1 .t3{display:block;color:var(--white);}
+.hero-sub{font-size:17px;line-height:1.75;color:var(--text);max-width:560px;margin:0 auto 50px;font-weight:300;}
+.hero-btns{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy);padding:15px 36px;border-radius:3px;font-weight:700;font-size:14px;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 6px 26px rgba(201,148,58,0.28);display:inline-block;cursor:pointer;border:none;font-family:'DM Sans',sans-serif;}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 34px rgba(201,148,58,0.38);}
+.btn-outline{border:1px solid rgba(201,148,58,0.35);color:var(--gold);padding:15px 36px;border-radius:3px;font-weight:500;font-size:14px;text-decoration:none;transition:background 0.2s;}
+.btn-outline:hover{background:rgba(201,148,58,0.07);}
+.hero-stats{display:flex;gap:52px;justify-content:center;margin-top:72px;padding-top:48px;border-top:1px solid rgba(201,148,58,0.12);flex-wrap:wrap;}
+.stat-n{font-family:'Playfair Display',serif;font-size:34px;font-weight:900;color:var(--gold);}
+.stat-l{font-size:11px;color:var(--grey);letter-spacing:1.5px;margin-top:4px;text-transform:uppercase;}
+
+/* SECTIONS */
+section{padding:96px 56px;}
+.container{max-width:1180px;margin:0 auto;}
+.sec-tag{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin-bottom:16px;}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,48px);font-weight:900;line-height:1.1;margin-bottom:20px;}
+.sec-sub{font-size:16px;color:var(--text);line-height:1.75;font-weight:300;}
+.center{text-align:center;}.center .sec-sub{max-width:580px;margin:0 auto;}
+.gold{color:var(--gold);}
+
+/* ABOUT */
+#about{background:var(--navy-mid);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.about-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px;}
+.badge{background:rgba(201,148,58,0.1);border:1px solid rgba(201,148,58,0.2);color:var(--gold);padding:6px 14px;border-radius:30px;font-size:12px;font-weight:500;}
+.about-card{background:linear-gradient(135deg,var(--navy-light),var(--navy-card));border:1px solid rgba(201,148,58,0.18);border-radius:10px;padding:40px;text-align:center;}
+.about-icon{width:86px;height:86px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-radius:50%;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-size:40px;box-shadow:0 14px 44px rgba(201,148,58,0.26);}
+.about-co{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;margin-bottom:14px;}
+.divider{width:36px;height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin:14px auto;}
+.about-reg{font-family:'Space Mono',monospace;font-size:10.5px;color:var(--grey);line-height:2.3;text-align:left;}
+.about-reg span{color:var(--gold-pale);}
+
+/* STUDIO */
+#studio{background:var(--navy);}
+.studio-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin-top:52px;}
+.studio-card{background:var(--navy-card);border:1px solid rgba(201,148,58,0.13);border-radius:10px;padding:34px;cursor:pointer;transition:border-color 0.25s,transform 0.25s,box-shadow 0.25s;position:relative;overflow:hidden;}
+.studio-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(201,148,58,0.05),transparent);opacity:0;transition:opacity 0.25s;}
+.studio-card:hover{border-color:rgba(201,148,58,0.4);transform:translateY(-3px);box-shadow:0 14px 44px rgba(0,0,0,0.3);}
+.studio-card:hover::before{opacity:1;}
+.card-tag{position:absolute;top:18px;right:18px;background:rgba(201,148,58,0.12);border:1px solid rgba(201,148,58,0.2);color:var(--gold);font-size:9px;font-weight:700;letter-spacing:2px;padding:3px 9px;border-radius:20px;text-transform:uppercase;}
+.card-price{font-family:'Playfair Display',serif;font-size:32px;font-weight:900;color:var(--gold);margin-bottom:6px;}
+.card-price span{font-size:14px;color:var(--grey);font-family:'DM Sans',sans-serif;font-weight:400;}
+.card-title{font-size:18px;font-weight:700;margin-bottom:10px;}
+.card-desc{font-size:13px;color:var(--text);line-height:1.7;margin-bottom:20px;}
+.card-features{list-style:none;display:flex;flex-direction:column;gap:7px;margin-bottom:24px;}
+.card-features li{font-size:12px;color:var(--text);display:flex;align-items:flex-start;gap:8px;line-height:1.5;}
+.card-features li::before{content:'✦';color:var(--gold);font-size:9px;margin-top:2px;flex-shrink:0;}
+.card-btn{width:100%;background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy);padding:12px;border-radius:3px;font-weight:700;font-size:13px;border:none;cursor:pointer;letter-spacing:0.4px;transition:opacity 0.2s;font-family:'DM Sans',sans-serif;}
+.card-btn:hover{opacity:0.88;}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(7,17,31,0.94);z-index:1000;overflow-y:auto;backdrop-filter:blur(10px);}
+.modal-overlay.active{display:flex;align-items:flex-start;justify-content:center;padding:36px 16px;}
+.modal{background:var(--navy-mid);border:1px solid rgba(201,148,58,0.22);border-radius:14px;width:100%;max-width:720px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,0.6);}
+.modal-header{background:linear-gradient(135deg,var(--navy-light),var(--navy-card));padding:26px 34px;border-bottom:1px solid rgba(201,148,58,0.1);display:flex;align-items:center;justify-content:space-between;}
+.modal-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;}
+.modal-title span{color:var(--gold);}
+.modal-close{background:none;border:none;color:var(--grey);font-size:22px;cursor:pointer;padding:4px;transition:color 0.2s;line-height:1;}
+.modal-close:hover{color:var(--gold);}
+.modal-body{padding:32px;}
+
+/* PROGRESS */
+.agent-progress{display:flex;gap:5px;margin-bottom:26px;}
+.prog-step{flex:1;height:3px;background:rgba(201,148,58,0.12);border-radius:3px;transition:background 0.3s;}
+.prog-step.done{background:var(--gold);}
+.prog-step.active{background:linear-gradient(90deg,var(--gold),var(--gold-light));}
+
+/* AGENT MSG */
+.agent-msg{background:rgba(201,148,58,0.06);border:1px solid rgba(201,148,58,0.14);border-radius:8px;padding:16px 20px;margin-bottom:18px;}
+.agent-msg-lbl{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:7px;}
+.agent-msg p{font-size:13px;color:var(--text);line-height:1.7;}
+
+/* FORM */
+.form-group{margin-bottom:18px;}
+.form-label{display:block;font-size:13px;font-weight:600;color:var(--white);margin-bottom:7px;}
+.form-input,.form-select,.form-textarea{width:100%;background:var(--navy-card);border:1px solid rgba(201,148,58,0.18);border-radius:6px;padding:11px 14px;color:var(--white);font-size:13px;font-family:'DM Sans',sans-serif;outline:none;transition:border-color 0.2s,box-shadow 0.2s;}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,148,58,0.09);}
+.form-input::placeholder,.form-textarea::placeholder{color:var(--grey);}
+.form-select{appearance:none;cursor:pointer;}
+.form-select option{background:var(--navy-card);}
+.form-textarea{resize:vertical;min-height:90px;}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+
+/* STYLE BTNS */
+.style-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:7px;}
+.style-btn{background:var(--navy-card);border:1px solid rgba(201,148,58,0.18);color:var(--text);padding:7px 14px;border-radius:30px;font-size:12px;cursor:pointer;transition:all 0.15s;font-family:'DM Sans',sans-serif;}
+.style-btn.active{background:rgba(201,148,58,0.14);border-color:var(--gold);color:var(--gold);}
+
+/* COLOR CHIPS */
+.color-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:7px;}
+.color-chip{width:32px;height:32px;border-radius:50%;cursor:pointer;border:3px solid transparent;transition:transform 0.15s,border-color 0.15s;}
+.color-chip.selected{border-color:var(--white);transform:scale(1.18);}
+
+/* UPLOAD */
+.upload-area{border:2px dashed rgba(201,148,58,0.2);border-radius:8px;padding:24px;text-align:center;cursor:pointer;transition:border-color 0.2s,background 0.2s;position:relative;}
+.upload-area:hover{border-color:rgba(201,148,58,0.45);background:rgba(201,148,58,0.03);}
+.upload-area input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;}
+.upload-area p{font-size:12px;color:var(--grey);margin-top:6px;}
+.upload-area .upload-icon{font-size:28px;}
+
+/* STEPS */
+.agent-step{display:none;}.agent-step.active{display:block;}
+
+/* GENERATING */
+.generating{text-align:center;padding:44px 20px;}
+.gen-spinner{width:52px;height:52px;border:3px solid rgba(201,148,58,0.15);border-top-color:var(--gold);border-radius:50%;animation:spin 0.9s linear infinite;margin:0 auto 18px;}
+@keyframes spin{to{transform:rotate(360deg)}}
+.gen-text{font-size:15px;color:var(--text);margin-bottom:6px;font-weight:500;}
+.gen-sub{font-size:12px;color:var(--grey);}
+
+/* LOGO OUTPUT */
+.logos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px;}
+.logo-option{background:var(--navy-card);border:2px solid rgba(201,148,58,0.14);border-radius:10px;padding:20px;text-align:center;cursor:pointer;transition:border-color 0.2s,transform 0.2s;position:relative;overflow:hidden;}
+.logo-option:hover,.logo-option.selected{border-color:var(--gold);transform:translateY(-2px);}
+.logo-option.selected{background:rgba(201,148,58,0.05);}
+.logo-option svg{width:100%;height:80px;}
+.logo-option-name{font-size:11px;color:var(--grey);margin-top:8px;font-family:'Space Mono',monospace;}
+.logo-wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(201,148,58,0.35);background:repeating-linear-gradient(45deg,transparent,transparent 10px,rgba(201,148,58,0.04) 10px,rgba(201,148,58,0.04) 11px);pointer-events:none;border-radius:8px;}
+
+/* DOC PREVIEW */
+.doc-preview-wrap{background:#f7f4ee;color:#2a2a2a;border-radius:8px;overflow:hidden;margin-bottom:18px;position:relative;}
+.doc-preview-wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:3px;color:rgba(201,148,58,0.28);background:repeating-linear-gradient(45deg,transparent,transparent 16px,rgba(201,148,58,0.04) 16px,rgba(201,148,58,0.04) 17px);pointer-events:none;z-index:10;font-weight:700;}
+.doc-inner{padding:28px;font-size:11px;line-height:1.6;}
+.doc-head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid #07111f;padding-bottom:14px;margin-bottom:14px;}
+.doc-co-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#07111f;}
+.doc-co-tag{font-size:8px;letter-spacing:2px;color:#c9943a;text-transform:uppercase;margin-top:2px;}
+.doc-co-detail{text-align:right;font-size:9px;color:#666;line-height:1.8;}
+.doc-section-title{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#c9943a;margin:12px 0 6px;font-weight:700;}
+.doc-to{font-size:10px;color:#444;line-height:1.9;margin-bottom:10px;}
+.doc-table{width:100%;border-collapse:collapse;margin:10px 0;}
+.doc-table th{background:#07111f;color:#fff;padding:6px 8px;font-size:9px;text-align:left;letter-spacing:0.5px;}
+.doc-table td{padding:6px 8px;font-size:10px;border-bottom:1px solid #e0d8cc;}
+.doc-table tfoot td{background:#f0ece0;font-weight:700;font-size:11px;}
+.doc-footer-bar{background:#07111f;color:rgba(255,255,255,0.5);font-size:8px;text-align:center;padding:8px;letter-spacing:1px;}
+
+/* PAYMENT */
+.pay-box{background:linear-gradient(135deg,var(--navy-light),var(--navy-card));border:1px solid rgba(201,148,58,0.22);border-radius:10px;padding:28px;text-align:center;margin-top:20px;}
+.pay-lock{font-size:32px;margin-bottom:10px;}
+.pay-amount{font-family:'Playfair Display',serif;font-size:40px;font-weight:900;color:var(--gold);margin-bottom:6px;}
+.pay-desc{font-size:13px;color:var(--text);margin-bottom:20px;line-height:1.6;}
+.pay-methods{display:flex;gap:8px;justify-content:center;margin:12px 0;flex-wrap:wrap;}
+.pay-method{background:rgba(201,148,58,0.08);border:1px solid rgba(201,148,58,0.18);color:var(--gold);padding:5px 12px;border-radius:4px;font-size:10px;font-weight:600;letter-spacing:0.5px;}
+.pay-note{font-size:11px;color:var(--grey);margin-top:12px;line-height:1.7;}
+.pay-note a{color:var(--gold);text-decoration:none;}
+.btn-full{width:100%;padding:14px;font-size:14px;}
+
+/* STEP NAV */
+.step-nav{display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:20px;border-top:1px solid rgba(201,148,58,0.09);}
+.step-back{background:none;border:1px solid rgba(201,148,58,0.18);color:var(--grey);padding:9px 20px;border-radius:4px;font-size:12px;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all 0.2s;}
+.step-back:hover{border-color:var(--gold);color:var(--gold);}
+.step-next{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy);padding:10px 26px;border-radius:4px;font-weight:700;font-size:13px;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:opacity 0.2s;}
+.step-next:hover{opacity:0.88;}
+
+/* SERVICES */
+#services{background:var(--navy-mid);}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px;}
+.svc-card{background:var(--navy-card);border:1px solid rgba(201,148,58,0.1);border-radius:10px;padding:32px;transition:border-color 0.2s,transform 0.2s;}
+.svc-card:hover{border-color:rgba(201,148,58,0.3);transform:translateY(-3px);}
+.svc-icon{font-size:28px;margin-bottom:14px;}
+.svc-title{font-size:16px;font-weight:700;margin-bottom:8px;}
+.svc-desc{font-size:12px;color:var(--text);line-height:1.7;margin-bottom:16px;}
+.svc-price{font-family:'Playfair Display',serif;font-size:20px;color:var(--gold);font-weight:700;}
+.svc-price small{font-size:12px;color:var(--grey);font-family:'DM Sans',sans-serif;font-weight:400;}
+
+/* PACKAGES */
+#packages{background:var(--navy);}
+.pkg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px;}
+.pkg-card{background:var(--navy-card);border:1px solid rgba(201,148,58,0.12);border-radius:10px;padding:28px;position:relative;transition:transform 0.2s,border-color 0.2s;}
+.pkg-card:hover{transform:translateY(-4px);border-color:rgba(201,148,58,0.3);}
+.pkg-card.featured{border-color:rgba(201,148,58,0.45);background:linear-gradient(160deg,var(--navy-light),var(--navy-card));}
+.pkg-badge{position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--navy);font-size:9px;font-weight:700;letter-spacing:1.5px;padding:3px 12px;border-radius:20px;text-transform:uppercase;white-space:nowrap;}
+.pkg-name{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:12px;}
+.pkg-price{font-family:'Playfair Display',serif;font-size:26px;font-weight:900;margin-bottom:4px;}
+.pkg-tagline{font-size:12px;color:var(--text);margin-bottom:16px;line-height:1.5;}
+.pkg-list{list-style:none;display:flex;flex-direction:column;gap:7px;}
+.pkg-list li{font-size:11px;color:var(--text);display:flex;align-items:flex-start;gap:7px;line-height:1.5;}
+.pkg-list li::before{content:'✦';color:var(--gold);font-size:8px;margin-top:3px;flex-shrink:0;}
+
+/* WHY */
+#why{background:var(--navy-mid);}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:52px;}
+.why-card{background:var(--navy-card);border:1px solid rgba(201,148,58,0.09);border-radius:10px;padding:28px;text-align:center;}
+.why-icon{font-size:32px;margin-bottom:14px;}
+.why-title{font-size:16px;font-weight:700;margin-bottom:8px;}
+.why-desc{font-size:12px;color:var(--text);line-height:1.7;}
+
+/* CONTACT */
+#contact{background:var(--navy);position:relative;overflow:hidden;}
+#contact::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 100%,rgba(201,148,58,0.05),transparent);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;position:relative;z-index:2;}
+.contact-info{display:flex;flex-direction:column;gap:24px;}
+.ci{display:flex;align-items:flex-start;gap:14px;}
+.ci-icon{width:42px;height:42px;background:rgba(201,148,58,0.09);border:1px solid rgba(201,148,58,0.18);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;}
+.ci-lbl{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:3px;}
+.ci-val{font-size:13px;color:var(--white);line-height:1.7;}
+.ci-val a{color:var(--text);text-decoration:none;transition:color 0.2s;}
+.ci-val a:hover{color:var(--gold);}
+.cf-box{background:var(--navy-card);border:1px solid rgba(201,148,58,0.16);border-radius:12px;padding:36px;}
+.cf-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;margin-bottom:22px;}
+
+/* FOOTER */
+footer{background:var(--navy-mid);border-top:1px solid rgba(201,148,58,0.09);padding:36px 56px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;}
+.footer-brand{font-family:'Playfair Display',serif;font-size:17px;}
+.footer-brand em{color:var(--gold);font-style:italic;}
+.footer-legal{font-family:'Space Mono',monospace;font-size:9.5px;color:var(--grey);line-height:2.2;}
+.footer-legal span{color:rgba(201,148,58,0.55);}
+.footer-copy{font-size:11px;color:var(--grey);}
+
+/* UTILS */
+.mt-8{margin-top:8px;}.mt-16{margin-top:16px;}.mt-24{margin-top:24px;}
+
+/* ERROR */
+.error-msg{background:rgba(220,50,50,0.1);border:1px solid rgba(220,50,50,0.25);color:#ff8080;padding:12px 16px;border-radius:6px;font-size:12px;margin-top:12px;display:none;}
+
+@media(max-width:900px){
+  nav{padding:14px 20px;}.nav-links{display:none;}
+  section{padding:70px 20px;}
+  .about-grid,.contact-grid{grid-template-columns:1fr;}
+  .studio-grid,.services-grid{grid-template-columns:1fr 1fr;}
+  .pkg-grid,.why-grid{grid-template-columns:1fr 1fr;}
+  #hero{padding:120px 20px 80px;}
+  .logos-grid{grid-template-columns:1fr;}
+  .form-grid{grid-template-columns:1fr;}
+  footer{padding:28px 20px;flex-direction:column;text-align:center;}
+}
+@media(max-width:560px){
+  .studio-grid,.services-grid,.pkg-grid,.why-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="#hero">
+    <img src="assets/logo.png" alt="Eyemagine" style="height:44px;width:auto;display:block;">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#studio">AI Studio</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-btn" href="#studio">Start Your Brand</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-tag">PNG's Premier AI Brand Studio</div>
+    <h1>
+      <span class="t1">Creating</span>
+      <span class="t2">Visual Impact,</span>
+      <span class="t3">Delivering Results.</span>
+    </h1>
+    <p class="hero-sub">Eyemagine Limited brings AI-powered brand design and business solutions to Papua New Guinea — professional logos, stationery, digital marketing and full business packages, all generated instantly.</p>
+    <div class="hero-btns">
+      <a class="btn-gold" href="#studio">Launch AI Brand Studio</a>
+      <a class="btn-outline" href="#services">See All Services</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-n">K50</div><div class="stat-l">Logo from</div></div>
+      <div class="stat"><div class="stat-n">K150</div><div class="stat-l">Full Stationery</div></div>
+      <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">AI Agent Live</div></div>
+      <div class="stat"><div class="stat-n">PNG</div><div class="stat-l">Owned & Based</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <div class="sec-tag">Who We Are</div>
+        <h2 class="sec-title">Port Moresby's Only <span class="gold">AI-Powered</span> Creative Agency</h2>
+        <p class="sec-sub">Eyemagine Limited is a fully registered PNG company combining AI technology with creative expertise to deliver professional branding and business solutions to SMEs, startups, and established businesses across Papua New Guinea.</p>
+        <p class="sec-sub mt-16">From a K50 AI-generated logo to a complete K35,000 enterprise package — we serve every level of business with the same quality and professionalism.</p>
+        <div class="about-badges">
+          <span class="badge">IPA Registered</span>
+          <span class="badge">IRC Compliant</span>
+          <span class="badge">AI-Powered</span>
+          <span class="badge">PNG Owned</span>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="about-icon" style="background:var(--navy);overflow:hidden;"><img src="assets/logo.png" alt="Eyemagine" style="width:64px;height:auto;"></div>
+        <div class="about-co">Eyemagine Limited</div>
+        <div class="divider"></div>
+        <div class="about-reg">
+          IPA Registration &nbsp;&nbsp;<span>1-127556</span><br>
+          Incorporated &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>14 August 2020</span><br>
+          TIN Number &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>501610299</span><br>
+          IRC Registered &nbsp;&nbsp;&nbsp;&nbsp;<span>6 November 2020</span><br>
+          P.O. Box &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>1734, Waterfront, NCD</span><br>
+          Jurisdiction &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>Papua New Guinea</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI STUDIO -->
+<section id="studio">
+  <div class="container">
+    <div class="center">
+      <div class="sec-tag">AI Brand Studio</div>
+      <h2 class="sec-title">Generate Your Brand <span class="gold">Right Now</span></h2>
+      <p class="sec-sub">Tell our AI about your business — it generates professional logos, stationery, and marketing content instantly. Preview free, pay only for your final files.</p>
+    </div>
+    <div class="studio-grid">
+
+      <div class="studio-card" onclick="openModal('logo')">
+        <span class="card-tag">AI Live</span>
+        <div class="card-price">K50 <span>one-time</span></div>
+        <div class="card-title">Branded Logo</div>
+        <div class="card-desc">Describe your business or upload a sketch — our AI generates 3 unique logo concepts. Pick your favourite and unlock the clean file.</div>
+        <ul class="card-features">
+          <li>3 unique AI-generated logo concepts</li>
+          <li>Upload sketch or describe your idea</li>
+          <li>Choose style, colours & feel</li>
+          <li>Watermarked preview — unlock on payment</li>
+          <li>Download clean PNG + SVG files</li>
+        </ul>
+        <button class="card-btn">Generate My Logo →</button>
+      </div>
+
+      <div class="studio-card" onclick="openModal('stationery')">
+        <span class="card-tag">Best Value</span>
+        <div class="card-price">K150 <span>full pack</span></div>
+        <div class="card-title">Full Stationery Pack</div>
+        <div class="card-desc">Logo + Letterhead + Invoice + Quote form — complete branded stationery for your business, all generated by AI.</div>
+        <ul class="card-features">
+          <li>AI-generated logo (3 options)</li>
+          <li>Professional company letterhead</li>
+          <li>Branded invoice template</li>
+          <li>Branded quotation form</li>
+          <li>All watermarked — unlock on payment</li>
+        </ul>
+        <button class="card-btn">Generate My Pack →</button>
+      </div>
+
+      <div class="studio-card" onclick="openModal('marketing')">
+        <span class="card-tag">AI Live</span>
+        <div class="card-price">K200 <span>/month</span></div>
+        <div class="card-title">Marketing Content Pack</div>
+        <div class="card-desc">AI generates your complete 30-day social media content calendar — ready-to-post captions, hashtags, ad copy and strategy.</div>
+        <ul class="card-features">
+          <li>30-day social media content calendar</li>
+          <li>Facebook & Instagram captions</li>
+          <li>Ad copy + call-to-action variations</li>
+          <li>Brand voice & strategy document</li>
+          <li>Watermarked preview — unlock on payment</li>
+        </ul>
+        <button class="card-btn">Generate My Content →</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="center">
+      <div class="sec-tag">Our Services</div>
+      <h2 class="sec-title">Everything Your Business <span class="gold">Needs</span></h2>
+      <p class="sec-sub">From AI-powered brand identity to full digital marketing management — Eyemagine is your one-stop business partner in PNG.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card"><div class="svc-icon">🎨</div><div class="svc-title">Logo Design</div><div class="svc-desc">AI-generated logo concepts tailored to your industry, style and colours. 3 variations, clean files included.</div><div class="svc-price">K50 <small>one-time</small></div></div>
+      <div class="svc-card"><div class="svc-icon">📄</div><div class="svc-title">Full Stationery Pack</div><div class="svc-desc">Logo + Letterhead + Invoice + Quote form — complete branded stationery for your business.</div><div class="svc-price">K150 <small>one-time</small></div></div>
+      <div class="svc-card"><div class="svc-icon">🌐</div><div class="svc-title">Website Design</div><div class="svc-desc">Professional single-page website with email signature — designed, built and delivered. Contact us for a quote.</div><div class="svc-price">from K500 <small>quoted</small></div></div>
+      <div class="svc-card"><div class="svc-icon">📱</div><div class="svc-title">AI Marketing Starter</div><div class="svc-desc">Claude AI generates 30 days of social media captions, hashtags and content calendar. Client manages posting.</div><div class="svc-price">K200–500 <small>/month</small></div></div>
+      <div class="svc-card"><div class="svc-icon">📊</div><div class="svc-title">Managed Marketing</div><div class="svc-desc">AI content generation + Eyemagine team manages scheduling, posting, ad campaigns and monthly reporting.</div><div class="svc-price">K800–2,500 <small>/month</small></div></div>
+      <div class="svc-card"><div class="svc-icon">🏢</div><div class="svc-title">Business Registration</div><div class="svc-desc">IPA company registration, IRC tax registration, and all PNG compliance documentation handled for you.</div><div class="svc-price">from K800 <small>incl. fees</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages">
+  <div class="container">
+    <div class="center">
+      <div class="sec-tag">Business Packages</div>
+      <h2 class="sec-title">Complete Launch <span class="gold">Packages</span></h2>
+      <p class="sec-sub">Everything you need to launch or upgrade your business — from startup basics to full AI-powered enterprise setup.</p>
+    </div>
+    <div class="pkg-grid">
+      <div class="pkg-card">
+        <div class="pkg-name">Basic</div>
+        <div class="pkg-price">K1,500</div>
+        <div class="pkg-tagline">Perfect for sole traders and new startups</div>
+        <ul class="pkg-list">
+          <li>Business name registration (IPA)</li>
+          <li>IRC tax registration (TIN)</li>
+          <li>Basic logo design</li>
+          <li>Business card template</li>
+          <li>Email signature</li>
+        </ul>
+      </div>
+      <div class="pkg-card featured">
+        <div class="pkg-badge">Most Popular</div>
+        <div class="pkg-name">Standard</div>
+        <div class="pkg-price">K5,000</div>
+        <div class="pkg-tagline">Full brand identity for growing businesses</div>
+        <ul class="pkg-list">
+          <li>Everything in Basic</li>
+          <li>Full stationery pack</li>
+          <li>Letterhead + Invoice + Quote</li>
+          <li>Company profile document</li>
+          <li>Social media profile setup</li>
+          <li>1-page website</li>
+        </ul>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-name">Premium</div>
+        <div class="pkg-price">K15,000</div>
+        <div class="pkg-tagline">Professional presence with marketing engine</div>
+        <ul class="pkg-list">
+          <li>Everything in Standard</li>
+          <li>Multi-page website</li>
+          <li>3-month AI marketing plan</li>
+          <li>30-day content calendar</li>
+          <li>Facebook & Instagram setup</li>
+          <li>Brand strategy document</li>
+          <li>Staff email setup</li>
+        </ul>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-name">AI Enterprise</div>
+        <div class="pkg-price">K35,000</div>
+        <div class="pkg-tagline">Full AI automation for scaling businesses</div>
+        <ul class="pkg-list">
+          <li>Everything in Premium</li>
+          <li>AI marketing automation system</li>
+          <li>Monthly content auto-generation</li>
+          <li>Analytics + reporting dashboard</li>
+          <li>Ad campaign management</li>
+          <li>Custom AI agent for your business</li>
+          <li>6-month managed service</li>
+          <li>Dedicated account manager</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="container">
+    <div class="center">
+      <div class="sec-tag">Why Choose Us</div>
+      <h2 class="sec-title">The <span class="gold">Eyemagine</span> Difference</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon">🤖</div><div class="why-title">AI-Powered Speed</div><div class="why-desc">Get logos, stationery and marketing content in minutes — not weeks. Our AI works 24/7 so you don't have to wait.</div></div>
+      <div class="why-card"><div class="why-icon">🇵🇬</div><div class="why-title">100% PNG</div><div class="why-desc">Fully registered PNG company. We understand the local market, legal requirements and what works in Papua New Guinea.</div></div>
+      <div class="why-card"><div class="why-icon">💰</div><div class="why-title">Fair PNG Pricing</div><div class="why-desc">Professional quality at prices that work for PNG businesses — from K50 for a logo to K35,000 for enterprise setup.</div></div>
+      <div class="why-card"><div class="why-icon">🔒</div><div class="why-title">Pay Only for Results</div><div class="why-desc">Preview everything for free. Only pay when you're happy with what you see. No subscriptions, no hidden fees.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="sec-tag">Get In Touch</div>
+        <h2 class="sec-title">Let's Build Your <span class="gold">Brand</span></h2>
+        <p class="sec-sub">Ready to start? Have questions about our packages? We're based in Port Moresby and serve businesses across PNG.</p>
+        <div class="contact-info mt-24">
+          <div class="ci"><div class="ci-icon">📞</div><div><div class="ci-lbl">Phone</div><div class="ci-val"><a href="tel:+67570601704">+675 70601704</a> &nbsp;/&nbsp; <a href="tel:+67581772141">+675 81772141</a></div></div></div>
+          <div class="ci"><div class="ci-icon">✉️</div><div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:eyemaginepng@gmail.com">eyemaginepng@gmail.com</a></div></div></div>
+          <div class="ci"><div class="ci-icon">📱</div><div><div class="ci-lbl">Social Media</div><div class="ci-val"><a href="https://facebook.com/eyemaginepng" target="_blank">facebook.com/eyemaginepng</a><br><span style="color:var(--grey)">@EyemaginePNG</span></div></div></div>
+          <div class="ci"><div class="ci-icon">📍</div><div><div class="ci-lbl">Address</div><div class="ci-val">P.O. Box 1734, Waterfront<br>National Capital District, PNG</div></div></div>
+        </div>
+      </div>
+      <div class="cf-box">
+        <div class="cf-title">Send Us a Message</div>
+        <div class="form-group"><label class="form-label">Your Name</label><input class="form-input" type="text" id="cf-name" placeholder="Full name"></div>
+        <div class="form-group"><label class="form-label">Phone / Email</label><input class="form-input" type="text" id="cf-contact" placeholder="How to reach you"></div>
+        <div class="form-group">
+          <label class="form-label">Service Interested In</label>
+          <select class="form-select" id="cf-service">
+            <option value="">Select a service...</option>
+            <option>Logo Design (K50)</option>
+            <option>Full Stationery Pack (K150)</option>
+            <option>Marketing Content Pack (K200/month)</option>
+            <option>Website Design (from K500)</option>
+            <option>Basic Package (K1,500)</option>
+            <option>Standard Package (K5,000)</option>
+            <option>Premium Package (K15,000)</option>
+            <option>AI Enterprise Package (K35,000)</option>
+            <option>Business Registration</option>
+            <option>Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-group"><label class="form-label">Message</label><textarea class="form-input form-textarea" id="cf-msg" placeholder="Tell us about your business and what you need..."></textarea></div>
+        <button class="btn-gold btn-full" onclick="submitContact()">Send Message →</button>
+        <div id="cf-success" style="display:none;margin-top:14px;background:rgba(201,148,58,0.1);border:1px solid rgba(201,148,58,0.2);border-radius:8px;padding:14px;text-align:center;color:var(--gold);font-size:13px;">
+          ✅ Message sent! We'll contact you within 24 hours.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Eye<em>magine</em> Limited</div>
+  <div class="footer-legal">
+    IPA <span>1-127556</span> &nbsp;|&nbsp; TIN <span>501610299</span> &nbsp;|&nbsp; P.O. Box <span>1734, Waterfront, NCD, PNG</span>
+  </div>
+  <div class="footer-copy">© 2024 Eyemagine Limited. All rights reserved.</div>
+</footer>
+
+<!-- ═══════════════════════════════════════ MODALS ═══════════════════════════════════════ -->
+
+<!-- LOGO MODAL -->
+<div class="modal-overlay" id="modal-logo">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title">🎨 <span>Logo</span> Generator</div>
+      <button class="modal-close" onclick="closeModal('logo')">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="agent-progress" id="logo-progress">
+        <div class="prog-step active" id="lp1"></div>
+        <div class="prog-step" id="lp2"></div>
+        <div class="prog-step" id="lp3"></div>
+      </div>
+
+      <!-- STEP 1: Business Info -->
+      <div class="agent-step active" id="logo-step-1">
+        <div class="agent-msg"><div class="agent-msg-lbl">👁 Eyemagine AI</div><p>Welcome! I'll generate 3 unique logo concepts for your business. Tell me a bit about your brand so I can create something perfect for you.</p></div>
+        <div class="form-group"><label class="form-label">Business Name <span style="color:var(--gold)">*</span></label><input class="form-input" id="l-bizname" placeholder="e.g. Highlands Coffee Co."></div>
+        <div class="form-group"><label class="form-label">Industry / Type of Business</label><input class="form-input" id="l-industry" placeholder="e.g. Coffee shop, Law firm, Construction..."></div>
+        <div class="form-group"><label class="form-label">Tagline or Slogan (optional)</label><input class="form-input" id="l-tagline" placeholder="e.g. Fresh from the Highlands"></div>
+        <div class="form-group">
+          <label class="form-label">Logo Style</label>
+          <div class="style-btns">
+            <button class="style-btn active" onclick="toggleStyle(this,'lstyle')">Modern</button>
+            <button class="style-btn" onclick="toggleStyle(this,'lstyle')">Traditional</button>
+            <button class="style-btn" onclick="toggleStyle(this,'lstyle')">Bold</button>
+            <button class="style-btn" onclick="toggleStyle(this,'lstyle')">Minimal</button>
+            <button class="style-btn" onclick="toggleStyle(this,'lstyle')">Elegant</button>
+            <button class="style-btn" onclick="toggleStyle(this,'lstyle')">Playful</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Preferred Colours</label>
+          <div class="color-row">
+            <div class="color-chip selected" style="background:#1a3260" onclick="toggleColor(this)" title="Navy Blue"></div>
+            <div class="color-chip" style="background:#c9943a" onclick="toggleColor(this)" title="Gold"></div>
+            <div class="color-chip" style="background:#2d6a4f" onclick="toggleColor(this)" title="Forest Green"></div>
+            <div class="color-chip" style="background:#c1121f" onclick="toggleColor(this)" title="Red"></div>
+            <div class="color-chip" style="background:#6a0572" onclick="toggleColor(this)" title="Purple"></div>
+            <div class="color-chip" style="background:#0077b6" onclick="toggleColor(this)" title="Ocean Blue"></div>
+            <div class="color-chip" style="background:#333333" onclick="toggleColor(this)" title="Black"></div>
+            <div class="color-chip" style="background:#e07a5f" onclick="toggleColor(this)" title="Coral"></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Upload Sketch or Reference (optional)</label>
+          <div class="upload-area">
+            <input type="file" id="l-sketch" accept="image/*" onchange="handleUpload(this,'l-sketch-name')">
+            <div class="upload-icon">📎</div>
+            <p id="l-sketch-name">Click to upload a sketch or inspiration image</p>
+          </div>
+        </div>
+        <div class="form-group"><label class="form-label">Anything else to know?</label><textarea class="form-input form-textarea" id="l-extra" placeholder="Any specific symbols, icons, or ideas you have in mind..."></textarea></div>
+        <div class="step-nav">
+          <button class="step-back" onclick="closeModal('logo')">Cancel</button>
+          <button class="step-next" onclick="generateLogos()">Generate 3 Logos →</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: Generating -->
+      <div class="agent-step" id="logo-step-2">
+        <div class="generating">
+          <div class="gen-spinner"></div>
+          <div class="gen-text" id="logo-gen-text">Creating your logo concepts...</div>
+          <div class="gen-sub">Gemini AI is designing 3 unique logos for your business</div>
+        </div>
+      </div>
+
+      <!-- STEP 3: Results -->
+      <div class="agent-step" id="logo-step-3">
+        <div class="agent-msg"><div class="agent-msg-lbl">👁 Eyemagine AI</div><p id="logo-result-msg">Here are 3 logo concepts for your business. Click one to select it, then unlock your clean files.</p></div>
+        <div class="logos-grid" id="logos-output"></div>
+        <div id="logo-error" class="error-msg"></div>
+        <div class="pay-box" id="logo-pay-box" style="display:none">
+          <div class="pay-lock">🔒</div>
+          <div class="pay-amount">K50.00</div>
+          <div class="pay-desc">You've selected <strong id="selected-logo-name">Logo Option 1</strong>.<br>Pay K50 to unlock your clean, watermark-free PNG + SVG files.</div>
+          <div class="pay-methods"><span class="pay-method">BSP VISA</span><span class="pay-method">Mastercard</span><span class="pay-method">Bank Transfer</span></div>
+          <button class="btn-gold btn-full" onclick="processBSPPayment('logo',50)">Pay K50 & Download Files →</button>
+          <div class="pay-note">Payment processed securely via BSP Internet Payment Gateway.<br>Files delivered to <a href="mailto:eyemaginepng@gmail.com">eyemaginepng@gmail.com</a> within 24 hours.<br>Questions? Call <a href="tel:+67570601704">+675 70601704</a></div>
+        </div>
+        <div class="step-nav">
+          <button class="step-back" onclick="resetModal('logo')">← Start Over</button>
+          <button class="step-next" onclick="openModal('stationery')">Upgrade to Full Pack (K150) →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATIONERY MODAL -->
+<div class="modal-overlay" id="modal-stationery">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title">📄 <span>Stationery</span> Pack Generator</div>
+      <button class="modal-close" onclick="closeModal('stationery')">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="agent-progress">
+        <div class="prog-step active" id="sp1"></div>
+        <div class="prog-step" id="sp2"></div>
+        <div class="prog-step" id="sp3"></div>
+      </div>
+
+      <!-- STEP 1 -->
+      <div class="agent-step active" id="stat-step-1">
+        <div class="agent-msg"><div class="agent-msg-lbl">👁 Eyemagine AI</div><p>I'll generate your complete branded stationery pack — letterhead, invoice and quote form. Fill in your business details below.</p></div>
+        <div class="form-grid">
+          <div class="form-group"><label class="form-label">Business Name <span style="color:var(--gold)">*</span></label><input class="form-input" id="s-bizname" placeholder="e.g. Highlands Coffee Co."></div>
+          <div class="form-group"><label class="form-label">Industry / Business Type</label><input class="form-input" id="s-industry" placeholder="e.g. Retail, Consulting..."></div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group"><label class="form-label">Phone Number</label><input class="form-input" id="s-phone" placeholder="+675 70000000"></div>
+          <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" id="s-email" placeholder="you@email.com"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Business Address</label><input class="form-input" id="s-address" placeholder="P.O. Box, City, Province, PNG"></div>
+        <div class="form-grid">
+          <div class="form-group"><label class="form-label">IPA Registration # (optional)</label><input class="form-input" id="s-ipa" placeholder="e.g. 1-127556"></div>
+          <div class="form-group"><label class="form-label">TIN Number (optional)</label><input class="form-input" id="s-tin" placeholder="e.g. 501610299"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Tagline / Slogan (optional)</label><input class="form-input" id="s-tagline" placeholder="Your business slogan here"></div>
+        <div class="form-group">
+          <label class="form-label">Brand Colour Scheme</label>
+          <div class="style-btns">
+            <button class="style-btn active" onclick="toggleStyle(this,'sscheme')">Navy & Gold</button>
+            <button class="style-btn" onclick="toggleStyle(this,'sscheme')">Green & White</button>
+            <button class="style-btn" onclick="toggleStyle(this,'sscheme')">Red & Black</button>
+            <button class="style-btn" onclick="toggleStyle(this,'sscheme')">Blue & White</button>
+            <button class="style-btn" onclick="toggleStyle(this,'sscheme')">Purple & Gold</button>
+            <button class="style-btn" onclick="toggleStyle(this,'sscheme')">Black & Gold</button>
+          </div>
+        </div>
+        <div class="step-nav">
+          <button class="step-back" onclick="closeModal('stationery')">Cancel</button>
+          <button class="step-next" onclick="generateStationery()">Generate My Pack →</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: Generating -->
+      <div class="agent-step" id="stat-step-2">
+        <div class="generating">
+          <div class="gen-spinner"></div>
+          <div class="gen-text" id="stat-gen-text">Building your stationery pack...</div>
+          <div class="gen-sub">Gemini AI is creating your letterhead, invoice and quote form</div>
+        </div>
+      </div>
+
+      <!-- STEP 3: Results -->
+      <div class="agent-step" id="stat-step-3">
+        <div class="agent-msg"><div class="agent-msg-lbl">👁 Eyemagine AI</div><p>Your stationery pack is ready! Preview your letterhead, invoice and quote form below. Pay K150 to unlock all clean, print-ready files.</p></div>
+
+        <!-- Tabs -->
+        <div style="display:flex;gap:8px;margin-bottom:18px;">
+          <button class="style-btn active" id="tab-lh" onclick="showTab('lh')">Letterhead</button>
+          <button class="style-btn" id="tab-inv" onclick="showTab('inv')">Invoice</button>
+          <button class="style-btn" id="tab-qt" onclick="showTab('qt')">Quote Form</button>
+        </div>
+
+        <div id="preview-lh" class="doc-preview-wrap">
+          <div class="doc-preview-wm">EYEMAGINE WATERMARK — PAY TO UNLOCK</div>
+          <div class="doc-inner" id="doc-letterhead"></div>
+          <div class="doc-footer-bar" id="doc-lh-footer"></div>
+        </div>
+        <div id="preview-inv" class="doc-preview-wrap" style="display:none">
+          <div class="doc-preview-wm">EYEMAGINE WATERMARK — PAY TO UNLOCK</div>
+          <div class="doc-inner" id="doc-invoice"></div>
+          <div class="doc-footer-bar" id="doc-inv-footer"></div>
+        </div>
+        <div id="preview-qt" class="doc-preview-wrap" style="display:none">
+          <div class="doc-preview-wm">EYEMAGINE WATERMARK — PAY TO UNLOCK</div>
+          <div class="doc-inner" id="doc-quote"></div>
+          <div class="doc-footer-bar" id="doc-qt-footer"></div>
+        </div>
+
+        <div id="stat-error" class="error-msg"></div>
+
+        <div class="pay-box">
+          <div class="pay-lock">🔒</div>
+          <div class="pay-amount">K150.00</div>
+          <div class="pay-desc">Unlock your complete stationery pack — Logo, Letterhead, Invoice & Quote form. All print-ready, watermark-free.</div>
+          <div class="pay-methods"><span class="pay-method">BSP VISA</span><span class="pay-method">Mastercard</span><span class="pay-method">Bank Transfer</span></div>
+          <button class="btn-gold btn-full" onclick="processBSPPayment('stationery',150)">Pay K150 & Download All Files →</button>
+          <div class="pay-note">Payment via BSP Internet Payment Gateway. Files delivered within 24 hours.<br>Questions? <a href="mailto:eyemaginepng@gmail.com">eyemaginepng@gmail.com</a> | <a href="tel:+67570601704">+675 70601704</a></div>
+        </div>
+        <div class="step-nav">
+          <button class="step-back" onclick="resetModal('stationery')">← Start Over</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MARKETING MODAL -->
+<div class="modal-overlay" id="modal-marketing">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title">📱 <span>Marketing</span> Content Generator</div>
+      <button class="modal-close" onclick="closeModal('marketing')">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="agent-progress">
+        <div class="prog-step active" id="mp1"></div>
+        <div class="prog-step" id="mp2"></div>
+        <div class="prog-step" id="mp3"></div>
+      </div>
+
+      <!-- STEP 1 -->
+      <div class="agent-step active" id="mkt-step-1">
+        <div class="agent-msg"><div class="agent-msg-lbl">👁 Eyemagine AI</div><p>I'll create a complete 30-day social media content calendar and marketing strategy for your business — ready to post on Facebook and Instagram.</p></div>
+        <div class="form-group"><label class="form-label">Business Name <span style="color:var(--gold)">*</span></label><input class="form-input" id="m-bizname" placeholder="e.g. Highlands Coffee Co."></div>
+        <div class="form-group"><label class="form-label">What does your business sell / offer?</label><textarea class="form-input form-textarea" id="m-product" placeholder="Describe your products or services..."></textarea></div>
+        <div class="form-group"><label class="form-label">Who are your target customers?</label><input class="form-input" id="m-audience" placeholder="e.g. Young professionals in Port Moresby, SME owners..."></div>
+        <div class="form-group">
+          <label class="form-label">Brand Tone</label>
+          <div class="style-btns">
+            <button class="style-btn active" onclick="toggleStyle(this,'mtone')">Professional</button>
+            <button class="style-btn" onclick="toggleStyle(this,'mtone')">Friendly</button>
+            <button class="style-btn" onclick="toggleStyle(this,'mtone')">Bold & Exciting</button>
+            <button class="style-btn" onclick="toggleStyle(this,'mtone')">Informative</button>
+            <button class="style-btn" onclick="toggleStyle(this,'mtone')">Inspirational</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Platforms</label>
+          <div class="style-btns">
+            <button class="style-btn active" onclick="toggleMulti(this)">Facebook</button>
+            <button class="style-btn active" onclick="toggleMulti(this)">Instagram</button>
+            <button class="style-btn" onclick="toggleMulti(this)">LinkedIn</button>
+            <button class="style-btn" onclick="toggleMulti(this)">WhatsApp Status</button>
+          </div>
+        </div>
+        <div class="form-group"><label class="form-label">Marketing Goals (optional)</label><input class="form-input" id="m-goals" placeholder="e.g. Get more customers, promote new product, build brand awareness..."></div>
+        <div class="step-nav">
+          <button class="step-back" onclick="closeModal('marketing')">Cancel</button>
+          <button class="step-next" onclick="generateMarketing()">Generate 30-Day Plan →</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: Generating -->
+      <div class="agent-step" id="mkt-step-2">
+        <div class="generating">
+          <div class="gen-spinner"></div>
+          <div class="gen-text" id="mkt-gen-text">Building your marketing plan...</div>
+          <div class="gen-sub">Gemini AI is creating your 30-day content calendar and strategy</div>
+        </div>
+      </div>
+
+      <!-- STEP 3: Results -->
+      <div class="agent-step" id="mkt-step-3">
+        <div class="agent-msg"><div class="agent-msg-lbl">👁 Eyemagine AI</div><p>Your 30-day marketing content plan is ready! This is a watermarked preview. Pay K200 to unlock the full, editable document.</p></div>
+        <div id="mkt-preview" style="background:var(--navy-card);border:1px solid rgba(201,148,58,0.14);border-radius:8px;padding:22px;max-height:360px;overflow-y:auto;font-size:12px;color:var(--text);line-height:1.8;position:relative;">
+          <div style="position:sticky;top:0;background:rgba(16,29,48,0.95);padding:8px 12px;border-radius:6px;margin-bottom:14px;font-family:'Space Mono',monospace;font-size:9px;letter-spacing:2px;color:rgba(201,148,58,0.5);text-align:center;">⚠ EYEMAGINE WATERMARKED PREVIEW — PAY TO UNLOCK FULL DOCUMENT</div>
+          <div id="mkt-output"></div>
+        </div>
+        <div id="mkt-error" class="error-msg"></div>
+        <div class="pay-box" style="margin-top:18px;">
+          <div class="pay-lock">🔒</div>
+          <div class="pay-amount">K200.00</div>
+          <div class="pay-desc">Unlock your complete 30-day content calendar, strategy document and ad copy — all editable, ready to post.</div>
+          <div class="pay-methods"><span class="pay-method">BSP VISA</span><span class="pay-method">Mastercard</span><span class="pay-method">Bank Transfer</span></div>
+          <button class="btn-gold btn-full" onclick="processBSPPayment('marketing',200)">Pay K200 & Download Full Plan →</button>
+          <div class="pay-note">Payment via BSP Internet Payment Gateway.<br>Questions? <a href="mailto:eyemaginepng@gmail.com">eyemaginepng@gmail.com</a> | <a href="tel:+67570601704">+675 70601704</a></div>
+        </div>
+        <div class="step-nav">
+          <button class="step-back" onclick="resetModal('marketing')">← Start Over</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════ JAVASCRIPT ═══════════════════════════════════ -->
+<script>
+// ── API KEYS ──
+// Claude (Anthropic) — get free at: https://console.anthropic.com
+const CLAUDE_KEY = 'PASTE_YOUR_ANTHROPIC_KEY_HERE';
+// Hugging Face — get free at: https://huggingface.co/settings/tokens
+const HF_KEY = 'PASTE_YOUR_HF_KEY_HERE';
+
+// ── CLAUDE API ──
+async function callClaude(prompt, maxTokens = 3000) {
+  if (!CLAUDE_KEY || CLAUDE_KEY === 'PASTE_YOUR_ANTHROPIC_KEY_HERE') {
+    throw new Error('No Claude API key set. Open index.html and paste your Anthropic key into CLAUDE_KEY.');
+  }
+  const res = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'x-api-key': CLAUDE_KEY,
+      'anthropic-version': '2023-06-01',
+      'anthropic-dangerous-direct-browser-access': 'true'
+    },
+    body: JSON.stringify({
+      model: 'claude-sonnet-4-6',
+      max_tokens: maxTokens,
+      messages: [{ role: 'user', content: prompt }]
+    })
+  });
+  if (!res.ok) {
+    let errMsg = 'API error ' + res.status;
+    try { const err = await res.json(); errMsg = err.error?.message || errMsg; } catch(e) {}
+    if (res.status === 401) throw new Error('Invalid Claude API key. Check your key at console.anthropic.com.');
+    if (res.status === 429) throw new Error('Rate limit reached. Wait a moment and try again.');
+    throw new Error(errMsg);
+  }
+  const data = await res.json();
+  return data.content?.[0]?.text || '';
+}
+
+// ── HUGGING FACE IMAGE API (FLUX.1) ──
+async function generateFluxImage(promptText) {
+  if (!HF_KEY || HF_KEY === 'PASTE_YOUR_HF_KEY_HERE') {
+    return null; // Gracefully skip if no HF key
+  }
+  const res = await fetch('https://api-inference.huggingface.co/models/black-forest-labs/FLUX.1-schnell', {
+    method: 'POST',
+    headers: {
+      'Authorization': 'Bearer ' + HF_KEY,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ inputs: promptText })
+  });
+  if (!res.ok) return null;
+  const blob = await res.blob();
+  return URL.createObjectURL(blob);
+}
+
+// Alias for backwards compatibility with any callGemini references
+async function callGemini(prompt) { return callClaude(prompt); }
+
+// ── MODAL CONTROL ──
+function openModal(type) {
+  document.getElementById('modal-' + type).classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(type) {
+  document.getElementById('modal-' + type).classList.remove('active');
+  document.body.style.overflow = '';
+}
+function resetModal(type) {
+  closeModal(type);
+  setTimeout(() => openModal(type), 100);
+}
+
+// Close on overlay click
+document.querySelectorAll('.modal-overlay').forEach(el => {
+  el.addEventListener('click', e => { if (e.target === el) { el.classList.remove('active'); document.body.style.overflow = ''; }});
+});
+
+// ── UI HELPERS ──
+function toggleStyle(btn, group) {
+  btn.closest('.style-btns').querySelectorAll('.style-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function toggleMulti(btn) { btn.classList.toggle('active'); }
+function toggleColor(chip) { chip.classList.toggle('selected'); }
+function handleUpload(input, labelId) {
+  document.getElementById(labelId).textContent = input.files[0] ? '✅ ' + input.files[0].name : 'Click to upload a sketch or inspiration image';
+}
+
+function getActiveStyle(wrap) {
+  const btn = wrap.querySelector('.style-btn.active');
+  return btn ? btn.textContent.trim() : 'Modern';
+}
+function getActiveColors() {
+  return Array.from(document.querySelectorAll('#modal-logo .color-chip.selected')).map(c => c.title).join(', ') || 'Navy Blue';
+}
+
+function showStep(prefix, num, totalSteps) {
+  for (let i = 1; i <= totalSteps; i++) {
+    const s = document.getElementById(prefix + '-step-' + i);
+    if (s) { s.classList.toggle('active', i === num); }
+  }
+}
+
+function showTab(tab) {
+  ['lh','inv','qt'].forEach(t => {
+    document.getElementById('preview-' + t).style.display = t === tab ? '' : 'none';
+    document.getElementById('tab-' + t).classList.toggle('active', t === tab);
+  });
+}
+
+// ── GEMINI API ──
+async function callGemini(prompt) {
+  if (!GEMINI_KEY || GEMINI_KEY === 'PASTE_YOUR_API_KEY_HERE') {
+    throw new Error('No API key set. Open index.html and paste your Google AI Studio key into GEMINI_KEY.');
+  }
+  const res = await fetch(GEMINI_URL, {
+    method: 'POST',
+    headers: {'Content-Type':'application/json'},
+    body: JSON.stringify({
+      contents:[{parts:[{text: prompt}]}],
+      generationConfig:{temperature:0.8, maxOutputTokens:3000}
+    })
+  });
+  if (!res.ok) {
+    let errMsg = 'API error ' + res.status;
+    try { const err = await res.json(); errMsg = err.error?.message || errMsg; } catch(e) {}
+    if (res.status === 400) throw new Error('Invalid API key or bad request. Check your key at aistudio.google.com.');
+    if (res.status === 403) throw new Error('API key blocked or quota exceeded. Get a new key at aistudio.google.com.');
+    if (res.status === 429) throw new Error('Rate limit reached. Wait a minute and try again (free tier limit).');
+    throw new Error(errMsg);
+  }
+  const data = await res.json();
+  return data.candidates?.[0]?.content?.parts?.[0]?.text || '';
+}
+
+// ── COLOUR SCHEME HELPER ──
+function getSchemeColors(scheme) {
+  const map = {
+    'Navy & Gold': {primary:'#07111f',accent:'#c9943a',text:'#07111f'},
+    'Green & White': {primary:'#2d6a4f',accent:'#52b788',text:'#1b4332'},
+    'Red & Black': {primary:'#c1121f',accent:'#e63946',text:'#1a0000'},
+    'Blue & White': {primary:'#0077b6',accent:'#00b4d8',text:'#03045e'},
+    'Purple & Gold': {primary:'#6a0572',accent:'#c9943a',text:'#3a0040'},
+    'Black & Gold': {primary:'#111111',accent:'#c9943a',text:'#111111'},
+  };
+  return map[scheme] || map['Navy & Gold'];
+}
+
+// ════════════════════ LOGO GENERATOR ════════════════════
+async function generateLogos() {
+  const bizname = document.getElementById('l-bizname').value.trim();
+  if (!bizname) { alert('Please enter your business name.'); return; }
+  const industry = document.getElementById('l-industry').value || 'General Business';
+  const tagline = document.getElementById('l-tagline').value || '';
+  const style = getActiveStyle(document.querySelector('#modal-logo .style-btns'));
+  const colors = getActiveColors();
+  const extra = document.getElementById('l-extra').value || '';
+
+  showStep('logo', 2, 3);
+
+  const genTexts = ['Analysing your business...','Designing concept 1...','Designing concept 2...','Designing concept 3...','Finalising logos...'];
+  let gi = 0;
+  const genInterval = setInterval(() => { if (gi < genTexts.length) { document.getElementById('logo-gen-text').textContent = genTexts[gi++]; } }, 1800);
+
+  const prompt = `You are a professional logo designer for Eyemagine Limited, a PNG creative agency.
+
+Create 3 distinct SVG logo concepts for this business:
+- Business Name: ${bizname}
+- Industry: ${industry}
+- Tagline: ${tagline}
+- Style: ${style}
+- Preferred Colors: ${colors}
+- Extra notes: ${extra}
+
+Return ONLY a JSON array with exactly 3 objects. No markdown, no code blocks, just raw JSON.
+Each object must have:
+- "name": string (e.g. "Concept A — Modern Crest")
+- "description": string (1 sentence describing the concept)
+- "fluxPrompt": string (a detailed text-to-image prompt for FLUX.1 to generate a photorealistic version of this logo concept)
+- "svg": string (complete valid SVG code, viewBox="0 0 200 100", include the business name as text, use appropriate colors from the palette, make it look professional and creative)
+
+The SVGs must:
+1. Include the business name as readable text
+2. Use colors that match the preferred palette
+3. Each be visually distinct from the others (different layouts, icons, typography styles)
+4. Be simple enough to render cleanly as a logo
+5. Include a relevant icon or symbol for the industry
+
+Return only the JSON array. Example structure:
+[{"name":"...","description":"...","fluxPrompt":"...","svg":"<svg viewBox='0 0 200 100'>...</svg>"},...]`;
+
+  try {
+    const raw = await callClaude(prompt);
+    clearInterval(genInterval);
+
+    let logos;
+    try {
+      const cleaned = raw.replace(/```json|```/g,'').trim();
+      logos = JSON.parse(cleaned);
+    } catch(e) {
+      // Try to extract JSON array from text
+      const match = raw.match(/\[[\s\S]*\]/);
+      if (match) { logos = JSON.parse(match[0]); }
+      else { throw new Error('Could not parse logo data'); }
+    }
+
+    const container = document.getElementById('logos-output');
+    container.innerHTML = '';
+    logos.forEach((logo, i) => {
+      const div = document.createElement('div');
+      div.className = 'logo-option';
+      div.innerHTML = `
+        <div class="logo-watermark">${logo.svg || `<svg viewBox="0 0 200 100"><text x="100" y="55" text-anchor="middle" font-size="18" fill="#c9943a" font-weight="bold">${bizname}</text></svg>`}</div>
+        <div class="logo-wm">PREVIEW</div>
+        <div class="logo-option-name">${logo.name || 'Concept ' + (i+1)}</div>
+      `;
+      div.addEventListener('click', () => {
+        document.querySelectorAll('.logo-option').forEach(o => o.classList.remove('selected'));
+        div.classList.add('selected');
+        document.getElementById('selected-logo-name').textContent = logo.name || 'Concept ' + (i+1);
+        document.getElementById('logo-pay-box').style.display = 'block';
+      });
+      container.appendChild(div);
+    });
+
+    document.getElementById('logo-result-msg').textContent = `Here are 3 logo concepts for "${bizname}". Click one to select, then unlock your clean files.`;
+    showStep('logo', 3, 3);
+    updateProgress('logo-progress', 3, 3);
+
+  } catch(err) {
+    clearInterval(genInterval);
+    showStep('logo', 3, 3);
+    document.getElementById('logo-error').style.display = 'block';
+    document.getElementById('logo-error').textContent = '⚠ Could not generate logos: ' + err.message + '. Please check your connection and try again.';
+    document.getElementById('logos-output').innerHTML = `<div style="grid-column:1/-1;text-align:center;color:var(--grey);font-size:13px;padding:20px;">Generation failed. Please try again or contact us at eyemaginepng@gmail.com</div>`;
+  }
+}
+
+function updateProgress(id, current, total) {
+  const bar = document.getElementById(id);
+  if (!bar) return;
+  bar.querySelectorAll('.prog-step').forEach((s,i) => {
+    s.classList.remove('active','done');
+    if (i + 1 < current) s.classList.add('done');
+    else if (i + 1 === current) s.classList.add('active');
+  });
+}
+
+// ════════════════════ STATIONERY GENERATOR ════════════════════
+async function generateStationery() {
+  const bizname = document.getElementById('s-bizname').value.trim();
+  if (!bizname) { alert('Please enter your business name.'); return; }
+  const industry = document.getElementById('s-industry').value || 'Business';
+  const phone = document.getElementById('s-phone').value || '+675 70601704';
+  const email = document.getElementById('s-email').value || 'info@yourbusiness.com';
+  const address = document.getElementById('s-address').value || 'Port Moresby, NCD, PNG';
+  const ipa = document.getElementById('s-ipa').value || '';
+  const tin = document.getElementById('s-tin').value || '';
+  const tagline = document.getElementById('s-tagline').value || '';
+  const scheme = getActiveStyle(document.querySelector('#modal-stationery .style-btns'));
+  const colors = getSchemeColors(scheme);
+
+  const statSteps = ['stat-step-1','stat-step-2','stat-step-3'];
+  document.getElementById('stat-step-1').classList.remove('active');
+  document.getElementById('stat-step-2').classList.add('active');
+
+  const genTexts = ['Designing your letterhead...','Building invoice template...','Creating quote form...','Applying branding...'];
+  let gi = 0;
+  const genInterval = setInterval(() => { if (gi < genTexts.length) document.getElementById('stat-gen-text').textContent = genTexts[gi++]; }, 1500);
+
+  const prompt = `You are a professional document designer for Eyemagine Limited PNG.
+
+Generate branded stationery content for:
+- Business: ${bizname}
+- Industry: ${industry}
+- Phone: ${phone}
+- Email: ${email}
+- Address: ${address}
+- IPA: ${ipa}
+- TIN: ${tin}
+- Tagline: ${tagline}
+
+Return ONLY raw JSON (no markdown, no code blocks):
+{
+  "letterhead_body": "HTML string for the body content of a letterhead (date area, To: field with sample recipient, sample body paragraph about their business, closing). Use inline styles.",
+  "invoice_rows": [{"item":"Sample Service 1","qty":1,"rate":500,"total":500},{"item":"Sample Service 2","qty":2,"rate":250,"total":500}],
+  "quote_rows": [{"item":"Proposed Service A","qty":1,"rate":800,"total":800},{"item":"Proposed Service B","qty":3,"rate":150,"total":450}]
+}`;
+
+  try {
+    const raw = await callGemini(prompt);
+    clearInterval(genInterval);
+
+    let data;
+    try {
+      const cleaned = raw.replace(/```json|```/g,'').trim();
+      data = JSON.parse(cleaned);
+    } catch(e) {
+      const match = raw.match(/\{[\s\S]*\}/);
+      if (match) data = JSON.parse(match[0]);
+      else throw new Error('Parse error');
+    }
+
+    const p = colors.primary, a = colors.accent;
+
+    // LETTERHEAD
+    document.getElementById('doc-letterhead').innerHTML = `
+      <div class="doc-head">
+        <div><div class="doc-co-name" style="color:${p}">${bizname}</div><div class="doc-co-tag" style="color:${a}">${tagline || industry}</div></div>
+        <div class="doc-co-detail">${phone}<br>${email}<br>${address}${ipa ? '<br>IPA: ' + ipa : ''}${tin ? '<br>TIN: ' + tin : ''}</div>
+      </div>
+      ${data.letterhead_body || `<p style="color:#444;font-size:11px;">Date: ___________</p><br><p style="color:#444;font-size:11px;">To: ___________<br>Dear Sir/Madam,</p><br><p style="color:#555;font-size:11px;">This letter is written on behalf of ${bizname} regarding our professional services. We look forward to working with you.</p><br><p style="color:#555;font-size:11px;">Yours sincerely,<br><br>_________________<br>${bizname}</p>`}`;
+    document.getElementById('doc-lh-footer').textContent = `${bizname} | ${phone} | ${email} | ${address}`;
+
+    // INVOICE
+    const invRows = data.invoice_rows || [{item:'Professional Service',qty:1,rate:500,total:500}];
+    const invTotal = invRows.reduce((s,r) => s + (r.total||0), 0);
+    document.getElementById('doc-invoice').innerHTML = `
+      <div class="doc-head">
+        <div><div class="doc-co-name" style="color:${p}">${bizname}</div><div class="doc-co-tag" style="color:${a}">TAX INVOICE</div></div>
+        <div class="doc-co-detail">${phone}<br>${email}<br>${address}${ipa ? '<br>IPA: '+ipa:''}</div>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:10px;">
+        <div><div class="doc-section-title" style="color:${a}">Bill To</div><div class="doc-to">Client Name<br>Client Company<br>Port Moresby, PNG</div></div>
+        <div style="text-align:right"><div class="doc-section-title" style="color:${a}">Invoice Details</div><div class="doc-to">Invoice #: INV-001<br>Date: ${new Date().toLocaleDateString()}<br>Due: 30 days</div></div>
+      </div>
+      <table class="doc-table">
+        <thead><tr><th style="background:${p}">Description</th><th style="background:${p}">Qty</th><th style="background:${p}">Rate (K)</th><th style="background:${p}">Total (K)</th></tr></thead>
+        <tbody>${invRows.map(r=>`<tr><td>${r.item}</td><td>${r.qty}</td><td>${r.rate}</td><td>${r.total}</td></tr>`).join('')}</tbody>
+        <tfoot><tr><td colspan="3" style="text-align:right;font-size:11px;font-weight:700;">TOTAL DUE:</td><td style="color:${a};font-size:13px;">K${invTotal.toLocaleString()}</td></tr></tfoot>
+      </table>
+      <div style="font-size:10px;color:#666;margin-top:8px;">Payment Terms: Bank transfer to ${bizname} | Thank you for your business</div>`;
+    document.getElementById('doc-inv-footer').textContent = `${bizname} | ${phone} | ${email}${ipa ? ' | IPA: '+ipa:''}${tin?' | TIN: '+tin:''}`;
+
+    // QUOTE
+    const qtRows = data.quote_rows || [{item:'Proposed Service',qty:1,rate:800,total:800}];
+    const qtTotal = qtRows.reduce((s,r) => s + (r.total||0), 0);
+    document.getElementById('doc-quote').innerHTML = `
+      <div class="doc-head">
+        <div><div class="doc-co-name" style="color:${p}">${bizname}</div><div class="doc-co-tag" style="color:${a}">QUOTATION</div></div>
+        <div class="doc-co-detail">${phone}<br>${email}<br>${address}</div>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:10px;">
+        <div><div class="doc-section-title" style="color:${a}">Prepared For</div><div class="doc-to">Client Name<br>Client Company<br>Port Moresby, PNG</div></div>
+        <div style="text-align:right"><div class="doc-section-title" style="color:${a}">Quote Details</div><div class="doc-to">Quote #: QT-001<br>Date: ${new Date().toLocaleDateString()}<br>Valid: 30 days</div></div>
+      </div>
+      <table class="doc-table">
+        <thead><tr><th style="background:${p}">Service / Item</th><th style="background:${p}">Qty</th><th style="background:${p}">Rate (K)</th><th style="background:${p}">Total (K)</th></tr></thead>
+        <tbody>${qtRows.map(r=>`<tr><td>${r.item}</td><td>${r.qty}</td><td>${r.rate}</td><td>${r.total}</td></tr>`).join('')}</tbody>
+        <tfoot><tr><td colspan="3" style="text-align:right;font-size:11px;font-weight:700;">TOTAL:</td><td style="color:${a};font-size:13px;">K${qtTotal.toLocaleString()}</td></tr></tfoot>
+      </table>
+      <div style="font-size:10px;color:#666;margin-top:8px;">This quote is valid for 30 days. To accept, please sign below.<br><br>Signature: ___________________ &nbsp;&nbsp; Date: ___________</div>`;
+    document.getElementById('doc-qt-footer').textContent = `${bizname} | ${phone} | ${email}`;
+
+    document.getElementById('stat-step-2').classList.remove('active');
+    document.getElementById('stat-step-3').classList.add('active');
+    showTab('lh');
+
+  } catch(err) {
+    clearInterval(genInterval);
+    document.getElementById('stat-step-2').classList.remove('active');
+    document.getElementById('stat-step-3').classList.add('active');
+    document.getElementById('stat-error').style.display = 'block';
+    document.getElementById('stat-error').textContent = '⚠ Generation error: ' + err.message + '. Please try again.';
+  }
+}
+
+// ════════════════════ MARKETING GENERATOR ════════════════════
+async function generateMarketing() {
+  const bizname = document.getElementById('m-bizname').value.trim();
+  if (!bizname) { alert('Please enter your business name.'); return; }
+  const product = document.getElementById('m-product').value || 'Products and services';
+  const audience = document.getElementById('m-audience').value || 'General public in PNG';
+  const tone = getActiveStyle(document.querySelector('#modal-marketing .style-btns'));
+  const goals = document.getElementById('m-goals').value || 'Build brand awareness and attract customers';
+
+  document.getElementById('mkt-step-1').classList.remove('active');
+  document.getElementById('mkt-step-2').classList.add('active');
+
+  const genTexts = ['Analysing your business...','Building content strategy...','Writing Week 1 posts...','Writing Weeks 2–4...','Generating ad copy...','Finalising your plan...'];
+  let gi = 0;
+  const genInterval = setInterval(() => { if (gi < genTexts.length) document.getElementById('mkt-gen-text').textContent = genTexts[gi++]; }, 1500);
+
+  const prompt = `You are a senior marketing strategist for Eyemagine Limited, a PNG creative agency.
+
+Create a 30-day social media marketing plan for:
+- Business: ${bizname}
+- Products/Services: ${product}
+- Target Audience: ${audience}
+- Tone: ${tone}
+- Goals: ${goals}
+- Location: Papua New Guinea
+
+Write a structured 30-day content plan with:
+
+1. BRAND STRATEGY SUMMARY (3-4 sentences about positioning and messaging for this PNG business)
+
+2. WEEK 1 POSTS (Days 1-7): For each day, write:
+   - Day number and theme
+   - Facebook/Instagram caption (ready to post, with emojis, relevant PNG context)
+   - 5 hashtags
+
+3. WEEK 2 POSTS (Days 8-14): Same format
+
+4. WEEK 3 POSTS (Days 15-21): Same format
+
+5. WEEK 4 POSTS (Days 22-30): Same format
+
+6. 3 FACEBOOK AD COPY VARIATIONS (headline + body text each)
+
+7. POSTING SCHEDULE RECOMMENDATION
+
+Make all content feel authentic to Papua New Guinea — reference local culture, market context, and PNG business environment where relevant. Keep captions engaging and natural.`;
+
+  try {
+    const content = await callClaude(prompt);
+    clearInterval(genInterval);
+
+    document.getElementById('mkt-output').innerHTML = content
+      .split('\n')
+      .map(line => {
+        if (line.startsWith('## ') || line.startsWith('# ')) return `<div style="font-family:'Playfair Display',serif;font-size:14px;color:var(--gold);margin:16px 0 8px;font-weight:700;">${line.replace(/^#+\s*/,'')}</div>`;
+        if (line.startsWith('**') && line.endsWith('**')) return `<div style="color:var(--white);font-weight:600;margin:10px 0 4px;">${line.replace(/\*\*/g,'')}</div>`;
+        if (line.trim().startsWith('-') || line.trim().startsWith('•')) return `<div style="padding-left:14px;color:var(--text);">• ${line.replace(/^[\s\-•]+/,'')}</div>`;
+        if (line.match(/^Day \d+/i)) return `<div style="color:var(--gold-pale);font-weight:600;margin:10px 0 3px;">${line}</div>`;
+        if (line.trim() === '') return '<div style="height:6px;"></div>';
+        return `<div style="color:var(--text);">${line}</div>`;
+      })
+      .join('');
+
+    document.getElementById('mkt-step-2').classList.remove('active');
+    document.getElementById('mkt-step-3').classList.add('active');
+
+  } catch(err) {
+    clearInterval(genInterval);
+    document.getElementById('mkt-step-2').classList.remove('active');
+    document.getElementById('mkt-step-3').classList.add('active');
+    document.getElementById('mkt-error').style.display = 'block';
+    document.getElementById('mkt-error').textContent = '⚠ Generation error: ' + err.message + '. Please try again.';
+  }
+}
+
+// ════════════════════ PAYMENT ════════════════════
+function processBSPPayment(type, amount) {
+  // BSP IPG PLACEHOLDER — Replace with your BSP merchant credentials when ready
+  // BSP IPG Integration Point:
+  // const BSP_MERCHANT_ID = 'YOUR_MERCHANT_ID';
+  // const BSP_IPG_URL = 'YOUR_BSP_IPG_URL';
+  // window.location.href = BSP_IPG_URL + '?merchant=' + BSP_MERCHANT_ID + '&amount=' + amount + '&ref=' + type;
+
+  // Current: Redirect to contact for manual payment
+  const msg = `Hi Eyemagine! I'd like to pay K${amount} for the ${type === 'logo' ? 'Logo Design' : type === 'stationery' ? 'Full Stationery Pack' : 'Marketing Content Pack'}. Please send me payment details.`;
+  const whatsapp = `https://wa.me/67570601704?text=${encodeURIComponent(msg)}`;
+  const email = `mailto:eyemaginepng@gmail.com?subject=Payment for ${type} - K${amount}&body=${encodeURIComponent(msg)}`;
+
+  const choice = confirm(`To complete payment of K${amount}:\n\nClick OK to message us on WhatsApp\nClick Cancel to email us instead\n\nWe'll process your payment and deliver your files within 24 hours.`);
+  if (choice) { window.open(whatsapp, '_blank'); }
+  else { window.location.href = email; }
+}
+
+// ════════════════════ CONTACT FORM ════════════════════
+function submitContact() {
+  const name = document.getElementById('cf-name').value.trim();
+  const contact = document.getElementById('cf-contact').value.trim();
+  const service = document.getElementById('cf-service').value;
+  const msg = document.getElementById('cf-msg').value.trim();
+  if (!name || !contact) { alert('Please enter your name and contact details.'); return; }
+  const emailBody = `Name: ${name}\nContact: ${contact}\nService: ${service}\nMessage: ${msg}`;
+  window.location.href = `mailto:eyemaginepng@gmail.com?subject=Enquiry from ${name}&body=${encodeURIComponent(emailBody)}`;
+  document.getElementById('cf-success').style.display = 'block';
+}
+</script>
+</body>
+</html>
